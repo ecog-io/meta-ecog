@@ -1,5 +1,8 @@
 # meta-ecog: EcoG OCPP Service Yocto Layer
 
+> **⚠️ This repository may be out of date.** The actively-maintained EcoG meta-layer now lives in the EcoG GmbH repository: **https://github.com/ecog-gmbh/meta-ecog**.
+> Please refer to the GmbH repository for the current BSP, kernel, and device-integration recipes.
+
 Yocto meta-layer providing the **EcoG OCPP 2.0.1 Charging Station service** and all its Python dependencies, built from source and installed directly into the rootfs.
 
 Compatible with **Yocto Scarthgap (5.0)**.
